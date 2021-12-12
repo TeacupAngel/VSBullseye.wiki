@@ -4,4 +4,4 @@ Spears are now also much easier to reach in the early metal ages, as spear head 
 
 New iron, meteoric iron, and steel spears are now a part of the spear family. They bring only a minimal increase in thrown damage (you can only throw a spear so hard, after all!) and are at range outclassed by advanced bows and arrows, but scale much better in melee and last much longer just like all iron-based tools. For the PvP players out there, spears now also have attack tiers, making them able to deal with armour.
 
-Finally, spears also have a much reduced accuracy penalty and can be thrown farther when running. 
+Finally, spears also have a much reduced accuracy penalty on the move and can be thrown farther when running. 
